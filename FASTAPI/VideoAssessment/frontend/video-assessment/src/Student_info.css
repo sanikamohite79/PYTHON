@@ -1,0 +1,392 @@
+
+:root {
+  --brand: #8b0000;
+  --brand-dark: #5f0000;
+  --brand-light: #fff0f0;
+  --ink: #242424;
+  --muted: #666;
+  --line: #e5e5e5;
+  --surface: #ffffff;
+  --page: #f5f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+/* Main Container */
+
+.assessment-container {
+  min-height: 100vh;
+}
+
+/* Header */
+
+header {
+  background: linear-gradient(
+    135deg,
+    var(--brand-dark),
+    var(--brand)
+  );
+  color: rgb(239, 233, 233);
+  padding: 28px 18px;
+  text-align: center;
+}
+
+header .brand {
+  margin: 0 0 5px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+header h1 {
+  margin: 0;
+ color: rgb(239, 233, 233);
+  font-size: clamp(24px, 4vw, 36px);
+}
+
+header p:last-child {
+  margin: 8px 0 0;
+  color: #f1e8e8;
+}
+
+/* Main Container */
+main {
+  max-width: 800px;
+  width: 100%;
+  margin: 24px auto;
+  padding: 0 16px 36px;
+  text-align: left;
+}
+
+/* Cards */
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+}
+/* Card Headings */
+.card h2 {
+  text-align: left;
+  font-size: 20px;
+  margin: 0 0 14px;
+}
+
+/* Description */
+.intro {
+  text-align: left;
+  color: var(--muted);
+  margin-top: -5px;
+}
+
+/* Assessment Rubric */
+.criterion {
+  text-align: left;
+}
+
+/* Overall Result */
+.summary {
+  text-align: left;
+}
+
+/* Scoring Guide */
+.rubric {
+  text-align: left;
+}
+
+.intro {
+  color: var(--muted);
+  margin-top: -5px;
+}
+
+/* Student Information */
+
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.fields input[type="text"],
+.feedback-section textarea {
+  width: 100%;
+  border: 1px solid #cfd2d8;
+  border-radius: 8px;
+  padding: 11px 12px;
+  font: inherit;
+  background: white;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #e5a4a4;
+  border-color: var(--brand);
+}
+
+/* Assessment Criteria */
+
+.criterion {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 15px 16px;
+  margin-top: 12px;
+}
+
+.criterion-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.criterion h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.criterion p {
+  color: var(--muted);
+  margin: 4px 0 10px;
+  font-size: 13px;
+}
+
+.score {
+  min-width: 56px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--brand);
+  background: var(--brand-light);
+  border-radius: 8px;
+  padding: 5px 8px;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--brand);
+  cursor: pointer;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Overall Result */
+
+.summary {
+  background: #faf5f5;
+  border: 1px solid #ecd5d5;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.summary small {
+  color: var(--muted);
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+.total {
+  color: var(--brand);
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.total-max {
+  font-size: 18px;
+  color: #666;
+}
+
+.level {
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.level-description {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+/* Feedback */
+
+.feedback-section {
+  margin-top: 16px;
+}
+
+.feedback-section textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Buttons */
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--brand);
+  color: white;
+}
+
+.primary:hover {
+  background: var(--brand-dark);
+}
+
+.secondary {
+  background: white;
+  color: var(--brand);
+  border: 1px solid var(--brand);
+}
+
+.neutral {
+  background: #eceef1;
+  color: #292929;
+}
+
+.message {
+  min-height: 22px;
+  color: #246b37;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* Scoring Guide */
+
+.rubric {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rubric div {
+  padding: 12px;
+  background: #f7f7f8;
+  border-radius: 8px;
+}
+
+.rubric strong {
+  display: block;
+}
+
+.scoring-note {
+  margin: 14px 0 0;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 8px 16px 24px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 620px) {
+  .fields,
+  .rubric {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  .summary {
+    align-items: flex-start;
+  }
+}
+
+/* Print / Save as PDF */
+
+@media print {
+  body {
+    background: white;
+  }
+
+  header {
+    background: white;
+    color: hsl(0, 50%, 97%);
+    border-bottom: 2px solid var(--brand);
+    padding: 12px;
+  }
+
+  header p:last-child {
+    color: hsl(0, 21%, 95%);
+  }
+
+  main {
+    margin: 10px auto;
+    max-width: none;
+  }
+
+  .card {
+    box-shadow: none;
+    break-inside: avoid;
+    padding: 12px;
+  }
+
+  .actions,
+  .message,
+  footer {
+    display: none !important;
+  }
+
+  input,
+  textarea {
+    border: 1px solid #aaa;
+  }
+
+  .criterion {
+    break-inside: avoid;
+  }
+
+  input[type="range"] {
+    print-color-adjust: exact;
+  }
+}

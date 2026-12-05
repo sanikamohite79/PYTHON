@@ -1,0 +1,337 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f5f6fa;
+
+    color: #333;
+}
+
+
+/* Navigation */
+
+nav {
+
+    background-color: #222;
+
+    color: white;
+
+    padding: 18px 50px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+.logo {
+
+    font-size: 22px;
+
+    font-weight: bold;
+}
+
+
+.nav-links {
+
+    display: flex;
+
+    gap: 25px;
+}
+
+
+.nav-links a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 16px;
+}
+
+
+.nav-links a:hover {
+
+    text-decoration: underline;
+}
+
+
+/* Main container */
+
+.container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 40px auto;
+}
+
+
+/* Header */
+
+.header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+
+.header h1 {
+
+    margin-bottom: 5px;
+}
+
+
+.header p {
+
+    color: #777;
+}
+
+
+/* Add button */
+
+.add-button {
+
+    background-color: #222;
+
+    color: white;
+
+    padding: 12px 20px;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+}
+
+
+.add-button:hover {
+
+    background-color: #444;
+}
+
+
+/* Search */
+
+.search-box {
+
+    margin-bottom: 20px;
+}
+
+
+.search-box input {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+
+/* Table */
+
+.table-container {
+
+    background-color: white;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    overflow-x: auto;
+}
+
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+
+th,
+td {
+
+    padding: 14px;
+
+    border-bottom: 1px solid #ddd;
+
+    text-align: left;
+}
+
+
+th {
+
+    background-color: #f0f0f0;
+}
+
+
+/* Buttons */
+
+.edit-button {
+
+    background-color: #4CAF50;
+
+    color: white;
+
+    padding: 7px 12px;
+
+    border: none;
+
+    border-radius: 4px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    margin-right: 5px;
+}
+
+
+.delete-button {
+
+    background-color: #e74c3c;
+
+    color: white;
+
+    padding: 7px 12px;
+
+    border: none;
+
+    border-radius: 4px;
+
+    cursor: pointer;
+}
+
+
+.edit-button:hover {
+
+    background-color: #3d8b40;
+}
+
+
+.delete-button:hover {
+
+    background-color: #c0392b;
+}
+
+
+/* Form */
+
+.form-container {
+
+    width: 500px;
+
+    max-width: 90%;
+
+    margin: 50px auto;
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 8px;
+}
+
+
+.form-container h1 {
+
+    margin-bottom: 25px;
+}
+
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+
+form label {
+
+    font-weight: bold;
+
+    margin-top: 8px;
+}
+
+
+form input,
+form textarea {
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+
+form textarea {
+
+    height: 100px;
+
+    resize: vertical;
+}
+
+
+form button {
+
+    margin-top: 15px;
+
+    padding: 12px;
+
+    background-color: #222;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+
+form button:hover {
+
+    background-color: #444;
+}
+
+
+.cancel-button {
+
+    text-align: center;
+
+    padding: 10px;
+
+    text-decoration: none;
+
+    color: #555;
+}
